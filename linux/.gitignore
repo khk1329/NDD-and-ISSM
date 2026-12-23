@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-linux-build/
+
+# Build outputs
+build/
+dist/
+rust/issm_matcher/target/
+
+# Tool binaries (built / downloaded by packaging/linux/build_linux.sh)
+tools/seqkit
+tools/issm_matcher

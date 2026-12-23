@@ -4,6 +4,8 @@ Latest release: in_silico_project_ver3.5.1.exe
 
 ※ Download from Releases → Assets
 
+**Linux version:** see [`linux/`](linux/README.md) (Linux executable: `in_silico_project_ver3.5.1_linux_x86_64.tar.gz` in Releases → Assets).
+
 Note: Do not use “Code → Download ZIP”. That only contains the source code and may include LFS pointer files instead of the real executable or large binary assets.
 
 # NGS Dataset Downloader (NDD) & In Silico Sequence Mining (ISSM)

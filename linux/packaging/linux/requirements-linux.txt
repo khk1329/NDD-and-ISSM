@@ -1,0 +1,13 @@
+# In silico project - Linux build/runtime dependencies
+PySide6>=6.6
+requests
+certifi
+biopython
+aiofiles
+numpy
+pandas
+matplotlib
+seaborn
+rapidfuzz
+psutil
+pyinstaller>=6.0

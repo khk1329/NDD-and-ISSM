@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=In silico Project
+Comment=NGS Dataset Downloader & In Silico Sequence Mining
+Exec=python3 "@APP_DIR@/in_silico_project.py"
+Path=@APP_DIR@
+Icon=@APP_DIR@/scripts/ui/icons/in_silico_icon.png
+Terminal=false
+Categories=Science;Biology;Education;
